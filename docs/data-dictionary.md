@@ -62,9 +62,4 @@ The Gold layer is the business-level representation of the data, structured to s
 
 - gold.fact_sales.customer_key → gold.dim_customers.customer_key (many sales lines to one customer)
 - gold.fact_sales.product_key → gold.dim_products.product_key (many sales lines to one product)
-
-## Notes
-
-- Personal data (PII): first_name, last_name, gender, birthdate in gold.dim_customers. Restrict access accordingly.
-- Special values: 'n/a' means the value is unknown or not provided by the source systems.
-- Gold objects are views built on the Silver layer, so they always reflect the latest load.
+  
