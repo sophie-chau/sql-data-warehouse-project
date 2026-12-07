@@ -10,6 +10,7 @@ The Gold layer is the business-level representation of the data, structured to s
 ## gold.dim_customers
 
 **Purpose:** Stores customer details enriched with demographic and geographic data.
+
 **Type:** Dimension table
 
 | Column Name | Data Type | Description |
@@ -28,6 +29,7 @@ The Gold layer is the business-level representation of the data, structured to s
 ## gold.dim_products
 
 **Purpose:** Provides information about the products and their attributes.
+
 **Type:** Dimension table
 
 | Column Name | Data Type | Description |
@@ -47,6 +49,7 @@ The Gold layer is the business-level representation of the data, structured to s
 ## gold.fact_sales
 
 **Purpose:** Stores transactional sales data for analytical purposes. One row per order line - product level
+
 **Type:** Fact table
 
 | Column Name | Data Type | Description |
