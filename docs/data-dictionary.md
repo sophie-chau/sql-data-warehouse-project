@@ -9,7 +9,7 @@ The Gold layer is the business-level representation of the data, structured to s
 
 ## gold.dim_customers
 
-**Purpose:** Stores customer details enriched with demographic and geographic data. One row for customer.
+**Purpose:** Stores customer details enriched with demographic and geographic data. One row per customer.
 
 **Type:** Dimension table
 
