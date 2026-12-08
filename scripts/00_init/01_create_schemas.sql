@@ -1,0 +1,3 @@
+CREATE SCHEMA IF NOT EXISTS bikeflow_bronze;
+CREATE SCHEMA IF NOT EXISTS bikeflow_silver;
+CREATE SCHEMA IF NOT EXISTS bikeflow_gold;
