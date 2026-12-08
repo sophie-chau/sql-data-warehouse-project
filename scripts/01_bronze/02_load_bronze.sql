@@ -11,9 +11,6 @@ Warning  : truncates each bronze table before loading, so existing data is delet
 ===============================================================================
 */
 
--- Note: LINES TERMINATED BY '\r\n' assumes Windows line endings.
--- If a file uses '\n', change it, or the last column keeps a trailing \r.
-
 -- ---------------------------------------------------------------------------
 -- CRM source
 -- ---------------------------------------------------------------------------
