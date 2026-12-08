@@ -6,7 +6,7 @@ Purpose  : Create the bronze tables for the CRM and ERP sources.
            Business columns are TEXT on purpose: bronze keeps raw data as
            received, and typing/validation happens in silver.
 Depends  : 00_init/01_create_schemas.sql
-Warning  : drops and recreates the tables, so loaded data is deleted.
+Warning  : Drops and recreates the tables, so loaded data is deleted.
 ===============================================================================
 */
 
